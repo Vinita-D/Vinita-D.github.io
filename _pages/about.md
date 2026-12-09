@@ -23,10 +23,9 @@ latest_posts:
   limit: 3
 ---
 
-What turns ordinary weather into an extreme? and why hot extremes are becoming more frequent ? I study the circulation patterns behind weather extremes such as heatwaves, cold spells and storms. I analyse how atmosphere’s dynamics and thermodynamics shapes these weather extremes. Using observation-based datasets, model simulations and Lagrangian transport methods to identify processes involved. 
+My research foucses on what turns ordinary weather into an extreme weather such as heatwaves, cold spells and storms. I analyse how atmosphere’s dynamics and thermodynamics shapes these weather extremes. Using observation-based datasets, model simulations and Lagrangian transport methods to anlalyse the physical process behing these extremes.
 The better we understand these circulations, the better we can project thier changes in future climate.
 
-I am a Postdoctoral Researcher at the University of Vienna. I received my PhD from LMD-IPSL / ENS-PSL in Paris, I studies monsoon systems during my M.Sc in atmospheric sciences.
 
 - **Postdoc**, [University of Vienna](https://flexteam.univie.ac.at/team/) (2025–2026): moisture and heat transport in heatwaves, Horizon Europe project Edu4ClimAte.
 - **PhD**, [LMD-IPSL](https://www.lmd.ipsl.fr/) / [ENS-PSL](https://www.ens.psl.eu/), Paris (2021–2024): atmospheric blocking and temperature extremes. Marie Skłodowska-Curie fellow ([EDIPI](https://edipi-itn.eu/)), with research stays at Imperial College London and Uppsala University.
